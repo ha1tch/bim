@@ -264,12 +264,13 @@ for mgr.IsRunning() {
 Copyright (C)2025 haitch
 
 h@ual.fi
+
 https://oldbytes.space/@haitchfive
 
 ## License
 Apache-2.0
 
-https://github.com/ha1tch/bim?tab=Apache-2.0-1-ov-file
+https://www.apache.org/licenses/LICENSE-2.0
 
 ## Dependencies
 
